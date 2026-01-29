@@ -14,6 +14,8 @@ import subprocess
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def run_command(command, cwd=None):
     """Run a shell command and return the output."""
     try:
